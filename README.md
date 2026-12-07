@@ -2,7 +2,7 @@
 
 Turma: 1º Informática · IFMT Campus Várzea Grande
 
-Meus desafios da disciplina de Algoritmos I ([material do curso](https://github.com/Parryplatypus/algoI-python-Parry).
+Meus desafios da disciplina de Algoritmos I [material do curso](https://github.com/Parryplatypus/algoI-python-Parry).
 
 | Desafio | Pasta | Status |
 |---|---|---|
